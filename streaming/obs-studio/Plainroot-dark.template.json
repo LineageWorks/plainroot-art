@@ -1,0 +1,957 @@
+{
+  "name": "Plainroot Dark",
+  "current_scene": "Starting Soon",
+  "current_program_scene": "Starting Soon",
+  "scene_order": [
+    {
+      "name": "Starting Soon"
+    },
+    {
+      "name": "Live Development"
+    },
+    {
+      "name": "Just Chatting — Webcam"
+    },
+    {
+      "name": "Just Chatting — Desktop"
+    },
+    {
+      "name": "Application Showcase"
+    },
+    {
+      "name": "Be Right Back"
+    },
+    {
+      "name": "Stream Ending"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Desktop Capture (configure)",
+      "id": "pipewire-desktop-capture-source",
+      "versioned_id": "pipewire-desktop-capture-source",
+      "uuid": "44293839-4347-4f72-829a-d2415e234f81",
+      "settings": {},
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Webcam (configure)",
+      "id": "v4l2_input",
+      "versioned_id": "v4l2_input",
+      "uuid": "fd4a2fc5-15a0-437c-af62-66c6e667d677",
+      "settings": {},
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Microphone (configure)",
+      "id": "pulse_input_capture",
+      "versioned_id": "pulse_input_capture",
+      "uuid": "3d833526-9a3b-42e0-8404-4c834859007a",
+      "settings": {
+        "device_id": "default"
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Chat Browser (configure)",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "ef5259ea-2118-4da9-b8b7-20b37291d478",
+      "settings": {
+        "url": "https://www.twitch.tv/popout/alexinasra/chat?popout=",
+        "width": 480,
+        "height": 740,
+        "is_local_file": false,
+        "css": "html, body {\n    background: transparent !important;\n    margin: 0 !important;\n    overflow: hidden !important;\n}\n.stream-chat,\n.stream-chat-header,\n.chat-room,\n.chat-shell,\n.chat-list,\n.chat-scrollable-area__message-container {\n    background: transparent !important;\n}\n.stream-chat-header,\n.chat-input,\n.community-highlight-stack__card,\n.chat-room__content > .chat-input {\n    display: none !important;\n}\n.chat-line__message {\n    font-family: \"Noto Sans\", sans-serif !important;\n    font-size: 18px !important;\n    line-height: 1.45 !important;\n    padding: 8px 12px !important;\n    color: #e0eae0 !important;\n    overflow-wrap: anywhere !important;\n}\n.chat-author__display-name {\n    font-weight: 700 !important;\n}\n::-webkit-scrollbar {\n    display: none !important;\n}\n/* Animate individual messages only; never hide parent containers. */\n@keyframes plainroot-chat-enter {\n    from { transform: translateY(4px); }\n    to { transform: translateY(0); }\n}\n@media (prefers-reduced-motion: no-preference) {\n    .chat-line__message {\n        animation: plainroot-chat-enter 180ms ease-out;\n    }\n}\n\n.chat-line__message .text-fragment { color: #e0eae0 !important; }\n",
+        "fps": 30,
+        "shutdown": false,
+        "restart_when_active": true
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Starting Soon • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "4a6187c2-0449-437d-9a09-6d671444aed0",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/01-starting-soon.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Starting Soon",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "97ac9bee-cc0a-4f22-b3ff-00b922dc65d1",
+      "settings": {
+        "items": [
+          {
+            "name": "Starting Soon • Artwork",
+            "source_uuid": "4a6187c2-0449-437d-9a09-6d671444aed0",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Live Development • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "8f6bacb0-f1cb-46e2-92ab-68bd313779d7",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/02-live-development.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Live Development",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "312cd7f8-bf75-4b78-b80f-987bd7cf77ae",
+      "settings": {
+        "items": [
+          {
+            "name": "Live Development • Artwork",
+            "source_uuid": "8f6bacb0-f1cb-46e2-92ab-68bd313779d7",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "44293839-4347-4f72-829a-d2415e234f81",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1856,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "fd4a2fc5-15a0-437c-af62-66c6e667d677",
+            "id": 3,
+            "visible": false,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1480,
+              "y": 740
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "3d833526-9a3b-42e0-8404-4c834859007a",
+            "id": 5,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Just Chatting • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "2739784b-8bce-44b1-828a-d294a67ce8ee",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/03-just-chatting.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Just Chatting — Webcam",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "366d0fdd-ccd9-4cd3-861e-6b087ea0b518",
+      "settings": {
+        "items": [
+          {
+            "name": "Just Chatting • Artwork",
+            "source_uuid": "2739784b-8bce-44b1-828a-d294a67ce8ee",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "fd4a2fc5-15a0-437c-af62-66c6e667d677",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1312,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Chat Browser (configure)",
+            "source_uuid": "ef5259ea-2118-4da9-b8b7-20b37291d478",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1388,
+              "y": 132
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 480,
+              "y": 824
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "3d833526-9a3b-42e0-8404-4c834859007a",
+            "id": 5,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Just Chatting — Desktop",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "792f6b0f-e28d-4149-8c86-52bc2660e869",
+      "settings": {
+        "items": [
+          {
+            "name": "Just Chatting • Artwork",
+            "source_uuid": "2739784b-8bce-44b1-828a-d294a67ce8ee",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "44293839-4347-4f72-829a-d2415e234f81",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1312,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Chat Browser (configure)",
+            "source_uuid": "ef5259ea-2118-4da9-b8b7-20b37291d478",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1388,
+              "y": 132
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 480,
+              "y": 824
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "3d833526-9a3b-42e0-8404-4c834859007a",
+            "id": 5,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Application Showcase • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "6c712a25-587e-467c-a7e4-3f5e3eaacb75",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/04-application-showcase.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Application Showcase",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "0d9fc7f6-53f2-441f-8ccd-bb33f38f569d",
+      "settings": {
+        "items": [
+          {
+            "name": "Application Showcase • Artwork",
+            "source_uuid": "6c712a25-587e-467c-a7e4-3f5e3eaacb75",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "44293839-4347-4f72-829a-d2415e234f81",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1856,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "3d833526-9a3b-42e0-8404-4c834859007a",
+            "id": 5,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Be Right Back • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "171139c1-3e1a-4967-9965-bd02647c6a5e",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/05-be-right-back.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Be Right Back",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "18b3ae27-3149-48ec-8c7f-02add927e5ea",
+      "settings": {
+        "items": [
+          {
+            "name": "Be Right Back • Artwork",
+            "source_uuid": "171139c1-3e1a-4967-9965-bd02647c6a5e",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Stream Ending • Artwork",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "uuid": "a19e1a9a-1192-4426-99a0-0b72118983e3",
+      "settings": {
+        "file": "__PLAINROOT_ROOT__/assets/dark/06-stream-ending.jpg",
+        "unload": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Stream Ending",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "97bb9a30-fe73-406f-8b6e-a0f409e0844c",
+      "settings": {
+        "items": [
+          {
+            "name": "Stream Ending • Artwork",
+            "source_uuid": "a19e1a9a-1192-4426-99a0-0b72118983e3",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {},
+            "hide_transition": {}
+          }
+        ],
+        "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "transitions": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "quick_transitions": [],
+  "saved_projectors": [],
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type": 2
+  },
+  "modules": {}
+}

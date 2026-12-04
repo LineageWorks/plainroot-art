@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Import Plainroot OBS v1.3 unchanged; add optional streaming installation.
+
 ## 4.0 staging.5
 - Import Relay Art v1.0.0 unchanged.
 - Archive prior starter and guides; install current release with games option.

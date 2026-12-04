@@ -1,0 +1,45 @@
+html, body {
+    background: transparent !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+}
+.stream-chat,
+.stream-chat-header,
+.chat-room,
+.chat-shell,
+.chat-list,
+.chat-scrollable-area__message-container {
+    background: transparent !important;
+}
+.stream-chat-header,
+.chat-input,
+.community-highlight-stack__card,
+.chat-room__content > .chat-input {
+    display: none !important;
+}
+.chat-line__message {
+    font-family: "Noto Sans", sans-serif !important;
+    font-size: 18px !important;
+    line-height: 1.45 !important;
+    padding: 8px 12px !important;
+    color: #e0eae0 !important;
+    overflow-wrap: anywhere !important;
+}
+.chat-author__display-name {
+    font-weight: 700 !important;
+}
+::-webkit-scrollbar {
+    display: none !important;
+}
+/* Animate individual messages only; never hide parent containers. */
+@keyframes plainroot-chat-enter {
+    from { transform: translateY(4px); }
+    to { transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .chat-line__message {
+        animation: plainroot-chat-enter 180ms ease-out;
+    }
+}
+
+.chat-line__message .text-fragment { color: #e0eae0 !important; }

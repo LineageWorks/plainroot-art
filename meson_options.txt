@@ -5,3 +5,5 @@ option('games', type: 'boolean', value: false, description: 'Install recovered n
 option('development_assets', type: 'boolean', value: false, description: 'Install experimental and development game collections')
 option('source_artwork', type: 'boolean', value: false, description: 'Install editable source artwork')
 option('plugins', type: 'boolean', value: false, description: 'Install Weather plugin visual assets')
+
+option('streaming', type: 'boolean', value: false, description: 'Install OBS Studio scene collection templates and artwork')

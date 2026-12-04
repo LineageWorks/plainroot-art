@@ -54,6 +54,12 @@
       "destination": "games/relay/",
       "status": "v1.0.0 artwork release",
       "sha256": "4950b8a3a2dbdf285c17fdc7bdc2982fac48a2917c411750207b53bcc68444cc"
+    },
+    {
+      "archive": "Plainroot-OBS-v1.3(1).zip",
+      "destination": "streaming/obs-studio/",
+      "status": "v1.3 streaming collection; OBS runtime not tested",
+      "sha256": "183d60ca3c4ad7e37e69da1c3f97946f5fa6c20b18c4fdf25366c63bfbd23513"
     }
   ],
   "pending": [

@@ -34,3 +34,7 @@ install_data('IDENTITY.md', 'ASSET-MANIFEST.json', install_dir: data / 'plainroo
 if get_option('plugins')
   install_subdir('plugins/weather', install_dir: data / 'plainroot-art' / 'plugins', exclude_files: ['plainroot-weather.desktop'], exclude_directories: ['reference'])
 endif
+
+if get_option('streaming')
+  install_subdir('streaming/obs-studio', install_dir: data / 'plainroot-art' / 'streaming')
+endif
