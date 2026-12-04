@@ -25,5 +25,5 @@ Starting Soon is static; no countdown is configured. Hardware sources require lo
 Twitch may change its page selectors or show consent/login prompts. No streaming credentials are included. Artwork is
 based on approved Plainroot OS wallpapers and identity assets. The two themes
 are separate collections. If you move the folder, rerun prepare.py and reimport.
-OBS itself was not available for runtime testing. JSON and artwork paths were
-checked programmatically; source availability depends on OBS build and plugins.
+Both themes were loaded in OBS 33.0.3. Test webcam, microphone, PipeWire
+capture, chat, and the debug feed with your local devices and OBS plugins.
