@@ -3,72 +3,138 @@
   "license": {
     "id": "CC-BY-SA-4.0",
     "name": "Creative Commons Attribution-ShareAlike 4.0 International",
-    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": "Only original material that Lineage Works has the right to license. Third-party material, separately licensed content, and trademarks are excluded unless an asset-specific notice grants rights.",
+    "attribution": "Lineage Works, Plainroot Art, and the collection or asset name; link to this license and describe modifications.",
+    "external_rights": "Not granted by this repository license; preserve and follow any asset-specific notices."
   },
   "imports": [
     {
       "archive": "plainroot-art-v3.zip",
       "destination": "",
       "status": "desktop baseline",
-      "sha256": "990c730b5ac7bc7d1753e80f4172c29cbeb67669b8dde5705610c437a19d27dc"
+      "sha256": "990c730b5ac7bc7d1753e80f4172c29cbeb67669b8dde5705610c437a19d27dc",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-snake-assets-v6.zip",
       "destination": "games/snake/",
       "status": "latest recovered",
-      "sha256": "b6a204a1ace430f4c6d8135237d7447c286fdefec694b78a445a0654e0558a74"
+      "sha256": "b6a204a1ace430f4c6d8135237d7447c286fdefec694b78a445a0654e0558a74",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-blocks-assets-v5.zip",
       "destination": "games/blocks/",
       "status": "approved",
-      "sha256": "f0d5509f63e0da533b934cc5f4ebbab347cd151a9985be87149a210d4b612572"
+      "sha256": "f0d5509f63e0da533b934cc5f4ebbab347cd151a9985be87149a210d4b612572",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-breaker-assets-v2.zip",
       "destination": "games/breaker/approved/",
       "status": "approved",
-      "sha256": "8a9a6ae28796a70c229405d2084a4dc134b1683f26067332ce9dfdd353a40c32"
+      "sha256": "8a9a6ae28796a70c229405d2084a4dc134b1683f26067332ce9dfdd353a40c32",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-breaker-assets-v3.zip",
       "destination": "games/breaker/drafts/v3/",
       "status": "draft",
-      "sha256": "9b5053e0b5149cf1d47acb26fc343dcafec3545b5331446afcc7d8f193cedbfc"
+      "sha256": "9b5053e0b5149cf1d47acb26fc343dcafec3545b5331446afcc7d8f193cedbfc",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-relay-starter.zip",
       "destination": "games/relay/history/starter/",
       "status": "superseded development starter",
-      "sha256": "a8da963024125fd7077f13f98393033766467b5e66f93a64bab0e7494261edf4"
+      "sha256": "a8da963024125fd7077f13f98393033766467b5e66f93a64bab0e7494261edf4",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-weather-v1.0-release.zip",
       "destination": "plugins/weather/",
       "status": "approved visual baseline",
-      "sha256": "4b5467ecea9fc547cd1253c4d47ee0ff1fe15533fb84d5401485ca1e9e08cc11"
+      "sha256": "4b5467ecea9fc547cd1253c4d47ee0ff1fe15533fb84d5401485ca1e9e08cc11",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "DasCapitalIdentity-1.0.0(1).zip",
       "destination": "games/dascapital/identity/",
-      "status": "production candidate pending visual approval",
-      "sha256": "c2d47e068c0a7144edda47e79329773a9b4d52f1765e7607c2b5a08f35b854de"
+      "status": "identity artwork release; UI-kit integration is separate",
+      "sha256": "c2d47e068c0a7144edda47e79329773a9b4d52f1765e7607c2b5a08f35b854de",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "plainroot-relay-art-v1.0.0.zip",
       "destination": "games/relay/",
       "status": "v1.0.0 artwork release",
-      "sha256": "4950b8a3a2dbdf285c17fdc7bdc2982fac48a2917c411750207b53bcc68444cc"
+      "sha256": "4950b8a3a2dbdf285c17fdc7bdc2982fac48a2917c411750207b53bcc68444cc",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     },
     {
       "archive": "Plainroot-OBS-v1.3(1).zip",
       "destination": "streaming/obs-studio/",
       "status": "v1.3 streaming collection; OBS runtime not tested",
-      "sha256": "183d60ca3c4ad7e37e69da1c3f97946f5fa6c20b18c4fdf25366c63bfbd23513"
+      "sha256": "183d60ca3c4ad7e37e69da1c3f97946f5fa6c20b18c4fdf25366c63bfbd23513",
+      "creator_attribution": "Individual creator names are not recorded in the extracted collection documentation.",
+      "rights_scope": "CC BY-SA 4.0 applies only to original material in this collection that Lineage Works has authority to license; separate third-party material is excluded.",
+      "source_record": "Archive filename and SHA-256 are recorded above; the original archive is not present in this checkout for reinspection."
     }
   ],
   "pending": [
-    "DasCapital identity visual approval",
-    "DasCapital gameplay artwork (not supplied)"
-  ]
+    "DasCapital gameplay artwork (not supplied)",
+    "Actual consumer UI integration and review in running software before promoting staging.5 to a release",
+    "Additional creator and source records for imported collections where available",
+    "DasCapital UI-kit integration and approval are handled separately; no rollout is included here"
+  ],
+  "release": {
+    "status": "staging",
+    "revision": 5,
+    "gate": [
+      "Integrate the approved assets into their actual consumer UI.",
+      "Review the assets in running consumer software before release.",
+      "Complete outstanding source, creator, and rights records for imported collections."
+    ]
+  },
+  "provenance": {
+    "wallpaper_products": {
+      "files": "wallpaper-originals/**/*.png",
+      "count": 24,
+      "embedded_record": "C2PA metadata reports creation and conversion by OpenAI Media Service API using ChatGPT gpt-image on 2026-11-21.",
+      "verification": "Metadata is present in all 24 PNG files; C2PA signatures and chain of custody have not been independently validated."
+    },
+    "weather_references": {
+      "files": [
+        "plugins/weather/reference/release-board.png",
+        "plugins/weather/reference/responsive-concept.png",
+        "plugins/weather/reference/visual-system.png"
+      ],
+      "embedded_record": "C2PA metadata reports ChatGPT gpt-image generation on 2026-12-04.",
+      "verification": "Metadata is present in these reference boards; signatures have not been independently validated. They are not the procedural Weather product scenes."
+    },
+    "wallpaper_sources": {
+      "files": "wallpapers/**/*.svg",
+      "purpose": "Editable source wrappers embedding raster wallpaper artwork; not installed as product wallpapers."
+    },
+    "archive_limit": "Per-archive creator and origin details are not present in the extracted documentation. See CREDITS.md; do not infer creator or third-party clearance from archive names."
+  }
 }

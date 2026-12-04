@@ -35,7 +35,7 @@ if get_option('source_artwork')
   install_subdir('applications', install_dir: data / 'plainroot-art')
   install_data('plainroot-art.svg', install_dir: data / 'plainroot-art')
 endif
-install_data('IDENTITY.md', 'ASSET-MANIFEST.json', install_dir: data / 'plainroot-art')
+install_data('IDENTITY.md', 'ASSET-MANIFEST.json', 'CREDITS.md', install_dir: data / 'plainroot-art')
 
 if get_option('plugins')
   install_subdir('plugins/weather', install_dir: data / 'plainroot-art' / 'plugins', exclude_files: ['plainroot-weather.desktop'], exclude_directories: ['reference'])
