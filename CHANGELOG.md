@@ -1,0 +1,19 @@
+# Changelog
+
+## 4.0 staging.5
+- Import Relay Art v1.0.0 unchanged.
+- Archive prior starter and guides; install current release with games option.
+
+## 4.0 staging.4
+- Import DasCapital Identity 1.0.0 unchanged, pending visual approval.
+- Include candidate identity in optional development asset installation.
+
+## 4.0 staging.3
+- Import Weather v1.0.0 visual release unchanged.
+- Add optional plugin asset installation.
+- DasCapital remains pending.
+
+## 4.0 staging.2
+- Recover Relay starter and v2 implementation guide.
+- Add configurable Meson installation.
+- Weather and DasCapital remain pending.

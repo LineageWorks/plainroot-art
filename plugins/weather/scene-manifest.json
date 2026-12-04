@@ -1,0 +1,36 @@
+{
+  "sizes": {
+    "desktop": [
+      3840,
+      2160
+    ],
+    "tablet-landscape": [
+      2048,
+      1536
+    ],
+    "tablet-portrait": [
+      1536,
+      2048
+    ],
+    "mobile": [
+      1440,
+      2560
+    ]
+  },
+  "conditions": [
+    "clear-day",
+    "partly-cloudy",
+    "cloudy",
+    "sunrise",
+    "sunset",
+    "clear-night",
+    "rain",
+    "thunderstorm",
+    "snow",
+    "fog"
+  ],
+  "fallback": "cloudy",
+  "path": "scenes/{device}/{condition}/scene.webp",
+  "version": "1.0.0",
+  "renderMode": "static"
+}

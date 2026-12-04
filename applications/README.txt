@@ -1,0 +1,1 @@
+Plainroot Adaptive Digital Leaf — proposed Micro and Compact variants. Original SVGs copied unchanged from approved v1. Light #59655B; dark #8D9D8F; symbolic currentColor. PNG sizes 16,24,32,48,64,96,128,256. Micro 16–24; Compact 32–48; Original 64–256. Transparent cutouts are boolean vector differences. Small variants require approval.

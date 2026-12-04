@@ -1,0 +1,184 @@
+{
+  "name": "DasCapitalIdentity",
+  "version": "1.0.0",
+  "date": "2026-12-04",
+  "visual_status": "approved",
+  "assets": [
+    {
+      "path": "README.md",
+      "sha256": "0d3391d6acfa673e52e3606c7e8e99d0f32e61ff145731439eda8b859c504750"
+    },
+    {
+      "path": "previews/identity_preview.png",
+      "sha256": "668cafc88e9573c4fc3f30dda2cb0543bffb24ae3455ce68e91e5b72cce62365"
+    },
+    {
+      "path": "svg/horizontal_white.svg",
+      "sha256": "d482867eaaa24605187f911fb54d59aada3c146fb39faf758258c2e32dfdccb4"
+    },
+    {
+      "path": "svg/horizontal_dark.svg",
+      "sha256": "b4973f41c6c42af56ea823baf0fb94348816422aadb01a61a442fcca3cc6c12d"
+    },
+    {
+      "path": "svg/stacked_light.svg",
+      "sha256": "a5280aaeb3d09438b5272b099508bf4dfcf0734209831b5b51e437467998ec5a"
+    },
+    {
+      "path": "svg/stacked_slogan_light.svg",
+      "sha256": "c27cf40840d994ffe94e8ecd8385e8657fa5e3ddba32acc46430bc19b86e7137"
+    },
+    {
+      "path": "svg/horizontal_slogan_white.svg",
+      "sha256": "7d66874fc19e41ae5c06219f8ce73b33e264205086a6c0cbd81b5be093568497"
+    },
+    {
+      "path": "svg/emblem_light.svg",
+      "sha256": "96ccdfe7cff5af0c6898f65d1919e6b5d4188ddfe36ba0e5e2fe63b466689691"
+    },
+    {
+      "path": "svg/stacked_slogan_white.svg",
+      "sha256": "b0cf7cf718886751824d03c71827469d1a90905a8615f836e1e785033d8146e3"
+    },
+    {
+      "path": "svg/stacked_white.svg",
+      "sha256": "8d1bd6a78db0f8f654eaf1774b1ea5d90373d5b518dd3fe3e383495f56182bb3"
+    },
+    {
+      "path": "svg/stacked_slogan_black.svg",
+      "sha256": "bf07ec75bee689026ee736016606fc61a9fec8c0b8027e436872edf7e8abc799"
+    },
+    {
+      "path": "svg/wordmark_light.svg",
+      "sha256": "95229394d1b797f3e16bba256b4ca93b4baba2acc51bceca0cb214f1999fc849"
+    },
+    {
+      "path": "svg/horizontal_light.svg",
+      "sha256": "ab472b89b2196015fcf00bd271fe7250c37ba5d6129bad58cb2007f3c28c6b24"
+    },
+    {
+      "path": "svg/emblem_dark.svg",
+      "sha256": "b6a446766cc146a2d834bc558f48c7ee8dd54c55670bd44e4a074ce961017d5e"
+    },
+    {
+      "path": "svg/emblem_black.svg",
+      "sha256": "3148f25a049afe8f2b50cbf9aa0bc23cf1341e8b2d0462545cdb7ecbf63f88a8"
+    },
+    {
+      "path": "svg/wordmark_dark.svg",
+      "sha256": "a1514cf127d32e8745fd5669104a8a1a3c310645c57e7e1ef132d95115abee4c"
+    },
+    {
+      "path": "svg/wordmark_white.svg",
+      "sha256": "71395fa5a31348dd4cde0b771ffcbf0f20ff4a3509ed19cda214842c36feecca"
+    },
+    {
+      "path": "svg/launcher_light.svg",
+      "sha256": "15f0f1bd7ba18935f9a746c13b608bf407d012db9d45fb157a99d0f1ac3a2f9a"
+    },
+    {
+      "path": "svg/wordmark_black.svg",
+      "sha256": "06af5d324aed28a2ab1e8dda5195590b71e131ee50f8a2167c5917cea04a4d63"
+    },
+    {
+      "path": "svg/launcher_dark.svg",
+      "sha256": "ef216a18cd9c88ea2252492f46ae97291fff523a4ddd76578c0678256f72b297"
+    },
+    {
+      "path": "svg/stacked_black.svg",
+      "sha256": "1573de2578be2db3b72f0b247ea57bf663488e5b2d18d41b4975009bd24643a0"
+    },
+    {
+      "path": "svg/horizontal_slogan_black.svg",
+      "sha256": "75d97e3752fd46858613bb2eaa44197add890bec63e9057361d9f11b74afcbcb"
+    },
+    {
+      "path": "svg/horizontal_slogan_dark.svg",
+      "sha256": "45dbd4965b5b0f876c7d3f1bd80f99e6277d24d0b60956d30b10f2cb093c6ffc"
+    },
+    {
+      "path": "svg/stacked_dark.svg",
+      "sha256": "10acd53683112fbaccf763b2b7c6db7a6acb240031f1eb9486de205597027df9"
+    },
+    {
+      "path": "svg/stacked_slogan_dark.svg",
+      "sha256": "b0242daf55cbb98e878798dafde6e87b80b4fdafa8e42f6e1be4428edc5944db"
+    },
+    {
+      "path": "svg/horizontal_slogan_light.svg",
+      "sha256": "7166f87d08ad83e233d44abfd661c5bdf42dfb0ed66f8e4bfd86fb0092d42e89"
+    },
+    {
+      "path": "svg/emblem_white.svg",
+      "sha256": "2e04faa1ba7930b19371ce865ced90c84b536254a5ae35bcac90656c19e9d70b"
+    },
+    {
+      "path": "svg/horizontal_black.svg",
+      "sha256": "0c96fa9a8eea7c800a61aeb34fed95ba5965b71c2cef8cb181248380ccbb1f1a"
+    },
+    {
+      "path": "png/launcher/launcher_dark_48.png",
+      "sha256": "f925c79f90d41980abb3ec98c54153b56d63f30acb7d103847f3cf4b53ecfdd3"
+    },
+    {
+      "path": "png/launcher/launcher_light_16.png",
+      "sha256": "fb2ba9ce2b074359cb961548d50e70160abdf881c17c91ec120f7a1ca8f8aa17"
+    },
+    {
+      "path": "png/launcher/launcher_light_24.png",
+      "sha256": "de03938b4b1610fa5062844bede5a4b05db4ec1d00fb724ee5413e9e8d596f54"
+    },
+    {
+      "path": "png/launcher/launcher_light_256.png",
+      "sha256": "a630b4cc35d6065236b19935bff25ef60881884cdc823e35f86f119a989022d2"
+    },
+    {
+      "path": "png/launcher/launcher_light_64.png",
+      "sha256": "129783141a20fe469935a427375f7b012b1886f793b1641b8290c02b8ee5f832"
+    },
+    {
+      "path": "png/launcher/launcher_light_512.png",
+      "sha256": "cc03de9ffcea9d8dd8892f177d278f27825a633b354d0b7f4538f7205ba88f80"
+    },
+    {
+      "path": "png/launcher/launcher_dark_64.png",
+      "sha256": "0924afd889dd4ef6d833a4d338fe022b4b854bccabd5fcc00a1b9343eac939b0"
+    },
+    {
+      "path": "png/launcher/launcher_dark_256.png",
+      "sha256": "0a4db3f325d06574166c3283c7022e629fdbd903d41b442319a46298019fc2d8"
+    },
+    {
+      "path": "png/launcher/launcher_dark_128.png",
+      "sha256": "d6f27aa5b8a987705f7bdede07bebce495ab3a10d1c77048648d7394537d4121"
+    },
+    {
+      "path": "png/launcher/launcher_dark_24.png",
+      "sha256": "67b459b32ea7b3286a7b7e96eb4a7c1d4458b423ee15e077d8ab14c5e521b698"
+    },
+    {
+      "path": "png/launcher/launcher_light_128.png",
+      "sha256": "1dab4c490a267396595c4f279bf97720be74338d2634599ffab4caf5ee8bee2b"
+    },
+    {
+      "path": "png/launcher/launcher_dark_512.png",
+      "sha256": "81830f4a2f6821f13c30c4953d3ac6cb2d337c58778e657c48f9c855b6334d6e"
+    },
+    {
+      "path": "png/launcher/launcher_dark_16.png",
+      "sha256": "46255c8f8b271019ed5a31574d192ce65691554dc8ed8e25e9258f7d25e77c64"
+    },
+    {
+      "path": "png/launcher/launcher_light_32.png",
+      "sha256": "2aca1f21096acccb40c8099b713699f7827df27ffe5e71eb0a09ff65ed125314"
+    },
+    {
+      "path": "png/launcher/launcher_light_48.png",
+      "sha256": "c902813e477c55bc6bceb044ad4b61474938b1fba1957afe59ff0cd99b11259d"
+    },
+    {
+      "path": "png/launcher/launcher_dark_32.png",
+      "sha256": "49d13b456f9bde3f46101386cf9643c3c85d82e527425354659d93d80fc7f67d"
+    }
+  ]
+}

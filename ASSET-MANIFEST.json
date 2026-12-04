@@ -1,0 +1,63 @@
+{
+  "version": "4.0-staging.5",
+  "imports": [
+    {
+      "archive": "plainroot-art-v3.zip",
+      "destination": "",
+      "status": "desktop baseline",
+      "sha256": "990c730b5ac7bc7d1753e80f4172c29cbeb67669b8dde5705610c437a19d27dc"
+    },
+    {
+      "archive": "plainroot-snake-assets-v6.zip",
+      "destination": "games/snake/",
+      "status": "latest recovered",
+      "sha256": "b6a204a1ace430f4c6d8135237d7447c286fdefec694b78a445a0654e0558a74"
+    },
+    {
+      "archive": "plainroot-blocks-assets-v5.zip",
+      "destination": "games/blocks/",
+      "status": "approved",
+      "sha256": "f0d5509f63e0da533b934cc5f4ebbab347cd151a9985be87149a210d4b612572"
+    },
+    {
+      "archive": "plainroot-breaker-assets-v2.zip",
+      "destination": "games/breaker/approved/",
+      "status": "approved",
+      "sha256": "8a9a6ae28796a70c229405d2084a4dc134b1683f26067332ce9dfdd353a40c32"
+    },
+    {
+      "archive": "plainroot-breaker-assets-v3.zip",
+      "destination": "games/breaker/drafts/v3/",
+      "status": "draft",
+      "sha256": "9b5053e0b5149cf1d47acb26fc343dcafec3545b5331446afcc7d8f193cedbfc"
+    },
+    {
+      "archive": "plainroot-relay-starter.zip",
+      "destination": "games/relay/history/starter/",
+      "status": "superseded development starter",
+      "sha256": "a8da963024125fd7077f13f98393033766467b5e66f93a64bab0e7494261edf4"
+    },
+    {
+      "archive": "plainroot-weather-v1.0-release.zip",
+      "destination": "plugins/weather/",
+      "status": "approved visual baseline",
+      "sha256": "4b5467ecea9fc547cd1253c4d47ee0ff1fe15533fb84d5401485ca1e9e08cc11"
+    },
+    {
+      "archive": "DasCapitalIdentity-1.0.0(1).zip",
+      "destination": "games/dascapital/identity/",
+      "status": "production candidate pending visual approval",
+      "sha256": "c2d47e068c0a7144edda47e79329773a9b4d52f1765e7607c2b5a08f35b854de"
+    },
+    {
+      "archive": "plainroot-relay-art-v1.0.0.zip",
+      "destination": "games/relay/",
+      "status": "v1.0.0 artwork release",
+      "sha256": "4950b8a3a2dbdf285c17fdc7bdc2982fac48a2917c411750207b53bcc68444cc"
+    }
+  ],
+  "pending": [
+    "DasCapital identity visual approval",
+    "DasCapital gameplay artwork (not supplied)"
+  ]
+}

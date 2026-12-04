@@ -1,0 +1,36 @@
+project('plainroot-art', version: '4.0.0', meson_version: '>=0.60.0')
+data = get_option('datadir')
+if get_option('icon_themes')
+  foreach theme : ['Plainroot-Light', 'Plainroot-Dark']
+    install_subdir('icons/' + theme, install_dir: data / 'icons')
+  endforeach
+endif
+if get_option('wallpapers')
+  install_subdir('wallpaper-originals/os', install_dir: data / 'backgrounds' / 'plainroot')
+  install_subdir('wallpaper-originals/de', install_dir: data / 'backgrounds' / 'plainroot')
+endif
+if get_option('branding')
+  install_subdir('branding', install_dir: data / 'plainroot-art')
+endif
+if get_option('games')
+  foreach game : ['snake', 'blocks']
+    install_subdir('games/' + game, install_dir: data / 'plainroot-art' / 'games')
+  endforeach
+  install_subdir('games/relay', install_dir: data / 'plainroot-art' / 'games', exclude_directories: ['history'])
+  install_subdir('games/breaker/approved', install_dir: data / 'plainroot-art' / 'games' / 'breaker')
+endif
+if get_option('development_assets')
+  install_subdir('games/dascapital', install_dir: data / 'plainroot-art' / 'games')
+  install_subdir('games/relay/history', install_dir: data / 'plainroot-art' / 'games' / 'relay')
+  install_subdir('games/breaker/drafts', install_dir: data / 'plainroot-art' / 'games' / 'breaker')
+endif
+if get_option('source_artwork')
+  install_subdir('master', install_dir: data / 'plainroot-art')
+  install_subdir('applications', install_dir: data / 'plainroot-art')
+  install_data('plainroot-art.svg', install_dir: data / 'plainroot-art')
+endif
+install_data('IDENTITY.md', 'ASSET-MANIFEST.json', install_dir: data / 'plainroot-art')
+
+if get_option('plugins')
+  install_subdir('plugins/weather', install_dir: data / 'plainroot-art' / 'plugins', exclude_files: ['plainroot-weather.desktop'], exclude_directories: ['reference'])
+endif
