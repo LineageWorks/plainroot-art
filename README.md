@@ -11,9 +11,9 @@ meson setup build --prefix=/usr/local
 meson install -C build
 ```
 
-For a staged package: `DESTDIR="$PWD/stage" meson install -C build`. Enable optional collections with `-Dgames=true`, `-Ddevelopment_assets=true`, or `-Dsource_artwork=true` at setup. Default installs themes, raster wallpapers, branding and metadata. Refresh icon caches after installation if required by the desktop. Game paths are proposed and not yet integrated with game executables. Meson configuration has not been executed in the authoring environment.
+For a staged package: `DESTDIR="$PWD/stage" meson install -C build`. Enable optional collections with `-Dgames=true`, `-Ddevelopment_assets=true`, or `-Dsource_artwork=true` at setup. Default installs themes, raster wallpapers, branding and metadata. The license installs under `share/licenses/plainroot-art/`. Refresh icon caches after installation if required by the desktop. Game paths are proposed and not yet integrated with game executables. Meson setup and the install plan were verified with Meson 1.9.1.
 
-Master SVG content must remain unchanged. Drafts are excluded from default installation. No artwork license has been selected here.
+Unless an asset has a separate notice, original artwork and other copyrightable material in this repository that Lineage Works has the rights to license are offered under CC BY-SA 4.0. Give attribution, link to the license, and identify modifications when redistributing material. Share adapted material under CC BY-SA 4.0. Third-party rights and trademarks are not granted by this license; preserve any asset-specific notices. Master SVG content must remain unchanged. Drafts are excluded from default installation. See `LICENSE` and `ASSET-MANIFEST.json`.
 
 Enable Weather asset installation with `-Dplugins=true`. Assets install under `share/plainroot-art/plugins/weather/`; reference boards and the desktop entry are not installed. Weather executable and global hicolor icon integration are outside this asset-only installation.
 

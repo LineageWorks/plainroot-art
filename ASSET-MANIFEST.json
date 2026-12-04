@@ -1,5 +1,10 @@
 {
   "version": "4.0-staging.5",
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "imports": [
     {
       "archive": "plainroot-art-v3.zip",

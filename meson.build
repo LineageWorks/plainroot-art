@@ -1,5 +1,11 @@
-project('plainroot-art', version: '4.0.0', meson_version: '>=0.60.0')
+project(
+  'plainroot-art',
+  version: '4.0.0',
+  license: 'CC-BY-SA-4.0',
+  meson_version: '>=0.60.0',
+)
 data = get_option('datadir')
+install_data('LICENSE', install_dir: data / 'licenses' / 'plainroot-art')
 if get_option('icon_themes')
   foreach theme : ['Plainroot-Light', 'Plainroot-Dark']
     install_subdir('icons/' + theme, install_dir: data / 'icons')
