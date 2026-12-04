@@ -10,13 +10,28 @@
       "name": "Live Development"
     },
     {
+      "name": "Live Development Webcam"
+    },
+    {
       "name": "Just Chatting — Webcam"
     },
     {
       "name": "Just Chatting — Desktop"
     },
     {
+      "name": "Just Chatting — DesktopWebcam"
+    },
+    {
       "name": "Application Showcase"
+    },
+    {
+      "name": "Application Showcase Webcam"
+    },
+    {
+      "name": "Debug Session"
+    },
+    {
+      "name": "Debug Session Webcam"
     },
     {
       "name": "Be Right Back"
@@ -90,6 +105,28 @@
         "fps": 30,
         "shutdown": false,
         "restart_when_active": true
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Plainroot Debug Session Feed",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "c72dc8f6-4816-516b-bcab-ac748961b27a",
+      "settings": {
+        "url": "about:blank",
+        "width": 1920,
+        "height": 1080,
+        "is_local_file": false,
+        "shutdown": true
       },
       "enabled": true,
       "muted": false,
@@ -329,6 +366,171 @@
           }
         ],
         "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Live Development Webcam",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "1eaa1cfe-5342-59f6-be8b-98d240d3ebb4",
+      "settings": {
+        "items": [
+          {
+            "name": "Live Development • Artwork",
+            "source_uuid": "b947209f-cc8d-4cb1-b058-2438d20f878d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "57486e64-2f3f-4870-928b-e03a579635b4",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1856,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "39e647e2-1b7a-4391-9a51-ccde63138d07",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1480,
+              "y": 740
+            },
+            "scale": {
+              "x": -1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "6696ebe3-bd13-46de-9c2b-5a0a0fdc8fa4",
+            "id": 4,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          }
+        ],
+        "id_counter": 4,
         "custom_size": false
       },
       "enabled": true,
@@ -659,6 +861,207 @@
       "private_settings": {}
     },
     {
+      "name": "Just Chatting — DesktopWebcam",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "15b08f44-abdd-5580-bc8f-3f9665e7c5b4",
+      "settings": {
+        "items": [
+          {
+            "name": "Just Chatting • Artwork",
+            "source_uuid": "52531e13-7afc-4ac3-a4e5-950db8d3ae0e",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "57486e64-2f3f-4870-928b-e03a579635b4",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1312,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Chat Browser (configure)",
+            "source_uuid": "42e16a6b-d807-4d55-a73f-1fdbbd2f9ec9",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1388,
+              "y": 132
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 480,
+              "y": 824
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "39e647e2-1b7a-4391-9a51-ccde63138d07",
+            "id": 5,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 88,
+              "y": 810
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "6696ebe3-bd13-46de-9c2b-5a0a0fdc8fa4",
+            "id": 4,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          }
+        ],
+        "id_counter": 5,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
       "name": "Application Showcase • Artwork",
       "id": "image_source",
       "versioned_id": "image_source",
@@ -782,6 +1185,393 @@
           }
         ],
         "id_counter": 6,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Application Showcase Webcam",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "0103e9cb-f5e6-5fb5-8197-1e793646f7e9",
+      "settings": {
+        "items": [
+          {
+            "name": "Application Showcase • Artwork",
+            "source_uuid": "9282c2db-da00-4c91-9ed2-3981fefc4424",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Desktop Capture (configure)",
+            "source_uuid": "57486e64-2f3f-4870-928b-e03a579635b4",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 32,
+              "y": 112
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1856,
+              "y": 864
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "39e647e2-1b7a-4391-9a51-ccde63138d07",
+            "id": 4,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1480,
+              "y": 740
+            },
+            "scale": {
+              "x": -1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "6696ebe3-bd13-46de-9c2b-5a0a0fdc8fa4",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          }
+        ],
+        "id_counter": 4,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Debug Session",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "96e6e58a-187c-5952-9a43-63e39ac8247d",
+      "settings": {
+        "items": [
+          {
+            "name": "Plainroot Debug Session Feed",
+            "source_uuid": "c72dc8f6-4816-516b-bcab-ac748961b27a",
+            "id": 1,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "6696ebe3-bd13-46de-9c2b-5a0a0fdc8fa4",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          }
+        ],
+        "id_counter": 2,
+        "custom_size": false
+      },
+      "enabled": true,
+      "muted": false,
+      "volume": 1.0,
+      "balance": 0.5,
+      "mixers": 255,
+      "flags": 0,
+      "sync": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Debug Session Webcam",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "604e4763-3a25-5534-8f7a-6bba2f73afb4",
+      "settings": {
+        "items": [
+          {
+            "name": "Plainroot Debug Session Feed",
+            "source_uuid": "c72dc8f6-4816-516b-bcab-ac748961b27a",
+            "id": 1,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Webcam (configure)",
+            "source_uuid": "39e647e2-1b7a-4391-9a51-ccde63138d07",
+            "id": 2,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 1480,
+              "y": 740
+            },
+            "scale": {
+              "x": -1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          },
+          {
+            "name": "Microphone (configure)",
+            "source_uuid": "6696ebe3-bd13-46de-9c2b-5a0a0fdc8fa4",
+            "id": 3,
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            }
+          }
+        ],
+        "id_counter": 3,
         "custom_size": false
       },
       "enabled": true,
