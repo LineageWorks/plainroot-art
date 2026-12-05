@@ -1,0 +1,2 @@
+# Future calendar and scheduling
+Support Gregorian, Hebrew, Islamic tabular, Umm al-Qura and regional observational dates. Primary/secondary calendars, month grid, agenda, event editor, reminders and calendar-specific recurrence. Preserve calendar identity, timezone, leap months, configurable sunset boundaries and regional Hijri overrides. Shared service architecture is proposed, not implemented. Support en/ar/he/ru/de, RTL navigation and localized numerals. Do not install or expose this feature in v1.0.

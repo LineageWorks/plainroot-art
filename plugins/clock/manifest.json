@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "analog": [
+    "minimal",
+    "classic",
+    "precision",
+    "outline",
+    "modern",
+    "roman"
+  ],
+  "digital": [
+    "sans",
+    "monospace",
+    "serif",
+    "seven-segment"
+  ],
+  "themes": [
+    "light",
+    "dark",
+    "system"
+  ],
+  "backgrounds": [
+    "transparent",
+    "solid",
+    "sunrise",
+    "daylight",
+    "sunset",
+    "night"
+  ],
+  "pivot": [
+    80,
+    80
+  ],
+  "calendar": false
+}
