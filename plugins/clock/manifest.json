@@ -1,18 +1,24 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "analog": [
     "minimal",
     "classic",
     "precision",
     "outline",
     "modern",
-    "roman"
+    "roman",
+    "industrial",
+    "railway",
+    "modern-ring",
+    "minimal-dot"
   ],
   "digital": [
     "sans",
     "monospace",
     "serif",
-    "seven-segment"
+    "seven-segment",
+    "segment-outline",
+    "segment-solid"
   ],
   "themes": [
     "light",
@@ -31,5 +37,15 @@
     80,
     80
   ],
-  "calendar": false
+  "calendar": false,
+  "worldClock": {
+    "runtimeRequired": true,
+    "zoneIdentifiers": "IANA",
+    "layouts": [
+      "row",
+      "column",
+      "grid"
+    ],
+    "dayNight": "optional solar data; otherwise label local AM/PM only"
+  }
 }

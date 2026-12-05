@@ -23,5 +23,13 @@
   "theme.light": "فاتح",
   "theme.dark": "داكن",
   "weather.updated": "آخر تحديث",
-  "weather.attribution": "بيانات الطقس من Open-Meteo"
+  "weather.attribution": "بيانات الطقس من Open-Meteo",
+  "clock.world_clock": "الساعة العالمية",
+  "clock.add_zone": "إضافة منطقة زمنية",
+  "clock.remove_zone": "إزالة منطقة زمنية",
+  "clock.time_zone": "المنطقة الزمنية",
+  "clock.local_time": "التوقيت المحلي",
+  "clock.utc_offset": "فرق التوقيت عن UTC",
+  "clock.smooth": "سلس",
+  "clock.stepped": "متدرج"
 }

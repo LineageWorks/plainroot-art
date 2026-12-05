@@ -23,5 +23,13 @@
   "theme.light": "Hell",
   "theme.dark": "Dunkel",
   "weather.updated": "Aktualisiert",
-  "weather.attribution": "Wetterdaten von Open-Meteo"
+  "weather.attribution": "Wetterdaten von Open-Meteo",
+  "clock.world_clock": "Weltuhr",
+  "clock.add_zone": "Zeitzone hinzufügen",
+  "clock.remove_zone": "Zeitzone entfernen",
+  "clock.time_zone": "Zeitzone",
+  "clock.local_time": "Ortszeit",
+  "clock.utc_offset": "UTC-Abweichung",
+  "clock.smooth": "Fließend",
+  "clock.stepped": "Schrittweise"
 }

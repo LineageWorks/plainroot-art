@@ -1,2 +1,2 @@
-# Plainroot Clock 1.0.0
-Approved visual direction; asset release only. Runtime integration and visual QA pending. See GUIDELINES.md and ../LOCALIZATION.md. Calendar artwork is reserved for future use; no scheduling service is included.
+# Plainroot Clock 1.1.0
+Artwork revision: additional analog and digital styles, world-clock icons and layout specifications. Native implementation and QA pending. Calendar and scheduling remain future-only. See GUIDELINES.md, WORLD-CLOCK.md and ../LOCALIZATION.md.

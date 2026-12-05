@@ -23,5 +23,13 @@
   "theme.light": "Light",
   "theme.dark": "Dark",
   "weather.updated": "Updated",
-  "weather.attribution": "Weather data by Open-Meteo"
+  "weather.attribution": "Weather data by Open-Meteo",
+  "clock.world_clock": "World clock",
+  "clock.add_zone": "Add time zone",
+  "clock.remove_zone": "Remove time zone",
+  "clock.time_zone": "Time zone",
+  "clock.local_time": "Local time",
+  "clock.utc_offset": "UTC offset",
+  "clock.smooth": "Smooth",
+  "clock.stepped": "Stepped"
 }

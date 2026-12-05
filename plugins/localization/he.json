@@ -23,5 +23,13 @@
   "theme.light": "בהיר",
   "theme.dark": "כהה",
   "weather.updated": "עדכון אחרון",
-  "weather.attribution": "נתוני מזג אוויר מאת Open-Meteo"
+  "weather.attribution": "נתוני מזג אוויר מאת Open-Meteo",
+  "clock.world_clock": "שעון עולמי",
+  "clock.add_zone": "הוספת אזור זמן",
+  "clock.remove_zone": "הסרת אזור זמן",
+  "clock.time_zone": "אזור זמן",
+  "clock.local_time": "שעה מקומית",
+  "clock.utc_offset": "הפרש מ־UTC",
+  "clock.smooth": "רציף",
+  "clock.stepped": "מדורג"
 }
