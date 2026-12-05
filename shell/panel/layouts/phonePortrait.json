@@ -1,0 +1,23 @@
+{
+  "presentation": "sheet",
+  "columns": 1,
+  "panelHeight": 48,
+  "start": [
+    "workspace-selector"
+  ],
+  "center": [
+    "window-title"
+  ],
+  "end": [
+    "tray",
+    "volume",
+    "network",
+    "performance-if-battery",
+    "battery-if-present",
+    "keyboard",
+    "clock",
+    "menu"
+  ],
+  "overflow": "control-center",
+  "direction": "logical"
+}

@@ -48,3 +48,7 @@ endif
 if get_option('streaming')
   install_subdir('streaming/obs-studio', install_dir: data / 'plainroot-art' / 'streaming')
 endif
+
+if get_option('branding')
+  install_subdir('shell', install_dir: data / 'plainroot-art')
+endif

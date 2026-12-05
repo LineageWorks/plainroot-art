@@ -1,0 +1,15 @@
+{
+  "presentation": "anchored",
+  "columns": 1,
+  "panelHeight": 32,
+  "fixed": [
+    "session-actions",
+    "navigation"
+  ],
+  "collapsible": [
+    "media",
+    "shortcuts"
+  ],
+  "scroll": "active-content",
+  "touchTarget": 48
+}

@@ -1,0 +1,15 @@
+{
+  "presentation": "overlay",
+  "columns": 2,
+  "panelHeight": 48,
+  "fixed": [
+    "session-actions",
+    "navigation"
+  ],
+  "collapsible": [
+    "media",
+    "shortcuts"
+  ],
+  "scroll": "active-content",
+  "touchTarget": 48
+}

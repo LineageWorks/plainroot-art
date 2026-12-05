@@ -1,0 +1,23 @@
+{
+  "presentation": "anchored",
+  "columns": 1,
+  "panelHeight": 32,
+  "start": [
+    "workspaces"
+  ],
+  "center": [
+    "window-title"
+  ],
+  "end": [
+    "tray",
+    "volume",
+    "network",
+    "performance-if-battery",
+    "battery-if-present",
+    "keyboard",
+    "clock",
+    "menu"
+  ],
+  "overflow": "control-center",
+  "direction": "logical"
+}

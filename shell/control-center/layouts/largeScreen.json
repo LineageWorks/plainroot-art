@@ -1,0 +1,15 @@
+{
+  "presentation": "floating",
+  "columns": 3,
+  "panelHeight": 48,
+  "fixed": [
+    "session-actions",
+    "navigation"
+  ],
+  "collapsible": [
+    "media",
+    "shortcuts"
+  ],
+  "scroll": "active-content",
+  "touchTarget": 48
+}
