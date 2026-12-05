@@ -31,5 +31,20 @@
   "clock.local_time": "Local time",
   "clock.utc_offset": "UTC offset",
   "clock.smooth": "Smooth",
-  "clock.stepped": "Stepped"
+  "clock.stepped": "Stepped",
+  "player.title": "Player",
+  "player.now_playing": "Now playing",
+  "player.play": "Play",
+  "player.pause": "Pause",
+  "player.stop": "Stop",
+  "player.next": "Next",
+  "player.previous": "Previous",
+  "player.shuffle": "Shuffle",
+  "player.repeat": "Repeat",
+  "player.no_media": "No active player",
+  "player.visualizer": "Sound visualizer",
+  "player.source": "Media source",
+  "player.volume": "Volume",
+  "player.mute": "Mute",
+  "player.live": "Live"
 }

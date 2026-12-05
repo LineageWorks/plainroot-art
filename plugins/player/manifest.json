@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "profiles": {
+    "controls": [
+      160,
+      48
+    ],
+    "mini": [
+      240,
+      56
+    ],
+    "compact": [
+      320,
+      72
+    ],
+    "standard": [
+      480,
+      136
+    ],
+    "expanded": [
+      640,
+      240
+    ],
+    "vertical": [
+      240,
+      320
+    ],
+    "artwork": [
+      240,
+      240
+    ]
+  },
+  "appearance": [
+    "transparent",
+    "system",
+    "solid",
+    "blurred-artwork",
+    "artwork-accent"
+  ],
+  "visualizer": {
+    "provider": "existing-native-component",
+    "enabled": "optional",
+    "modeDiscovery": true,
+    "placements": [
+      "inline",
+      "below",
+      "expanded"
+    ],
+    "settings": [
+      "mode",
+      "barCount",
+      "sampleCount",
+      "width",
+      "height",
+      "spectrum"
+    ],
+    "runtimeRequired": true
+  },
+  "media": "MPRIS",
+  "locales": [
+    "en",
+    "ar",
+    "he",
+    "ru",
+    "de"
+  ]
+}

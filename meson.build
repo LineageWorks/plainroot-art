@@ -38,9 +38,10 @@ endif
 install_data('IDENTITY.md', 'ASSET-MANIFEST.json', 'CREDITS.md', install_dir: data / 'plainroot-art')
 
 if get_option('plugins')
-  foreach plugin : ['weather', 'clock']
+  foreach plugin : ['weather', 'clock', 'player']
     install_subdir('plugins/' + plugin, install_dir: data / 'plainroot-art' / 'plugins', exclude_files: plugin == 'weather' ? ['plainroot-weather.desktop'] : [], exclude_directories: plugin == 'weather' ? ['reference'] : ['reference', 'future'])
   endforeach
+  install_subdir('plugins/localization', install_dir: data / 'plainroot-art' / 'plugins')
   install_data('plugins/LOCALIZATION.md', install_dir: data / 'plainroot-art' / 'plugins')
 endif
 

@@ -31,5 +31,20 @@
   "clock.local_time": "Местное время",
   "clock.utc_offset": "Смещение UTC",
   "clock.smooth": "Плавно",
-  "clock.stepped": "Пошагово"
+  "clock.stepped": "Пошагово",
+  "player.title": "Проигрыватель",
+  "player.now_playing": "Сейчас играет",
+  "player.play": "Воспроизвести",
+  "player.pause": "Пауза",
+  "player.stop": "Остановить",
+  "player.next": "Следующий",
+  "player.previous": "Предыдущий",
+  "player.shuffle": "Случайный порядок",
+  "player.repeat": "Повтор",
+  "player.no_media": "Нет активного проигрывателя",
+  "player.visualizer": "Визуализатор звука",
+  "player.source": "Источник медиа",
+  "player.volume": "Громкость",
+  "player.mute": "Без звука",
+  "player.live": "Прямой эфир"
 }

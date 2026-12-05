@@ -31,5 +31,20 @@
   "clock.local_time": "Ortszeit",
   "clock.utc_offset": "UTC-Abweichung",
   "clock.smooth": "Fließend",
-  "clock.stepped": "Schrittweise"
+  "clock.stepped": "Schrittweise",
+  "player.title": "Player",
+  "player.now_playing": "Aktuelle Wiedergabe",
+  "player.play": "Wiedergabe",
+  "player.pause": "Pause",
+  "player.stop": "Stopp",
+  "player.next": "Weiter",
+  "player.previous": "Zurück",
+  "player.shuffle": "Zufallswiedergabe",
+  "player.repeat": "Wiederholen",
+  "player.no_media": "Kein aktiver Player",
+  "player.visualizer": "Audio-Visualisierung",
+  "player.source": "Medienquelle",
+  "player.volume": "Lautstärke",
+  "player.mute": "Stummschalten",
+  "player.live": "Live"
 }

@@ -31,5 +31,20 @@
   "clock.local_time": "التوقيت المحلي",
   "clock.utc_offset": "فرق التوقيت عن UTC",
   "clock.smooth": "سلس",
-  "clock.stepped": "متدرج"
+  "clock.stepped": "متدرج",
+  "player.title": "المشغّل",
+  "player.now_playing": "قيد التشغيل",
+  "player.play": "تشغيل",
+  "player.pause": "إيقاف مؤقت",
+  "player.stop": "إيقاف",
+  "player.next": "التالي",
+  "player.previous": "السابق",
+  "player.shuffle": "تشغيل عشوائي",
+  "player.repeat": "تكرار",
+  "player.no_media": "لا يوجد مشغّل نشط",
+  "player.visualizer": "المؤثرات الصوتية المرئية",
+  "player.source": "مصدر الوسائط",
+  "player.volume": "مستوى الصوت",
+  "player.mute": "كتم الصوت",
+  "player.live": "مباشر"
 }

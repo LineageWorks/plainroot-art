@@ -31,5 +31,20 @@
   "clock.local_time": "שעה מקומית",
   "clock.utc_offset": "הפרש מ־UTC",
   "clock.smooth": "רציף",
-  "clock.stepped": "מדורג"
+  "clock.stepped": "מדורג",
+  "player.title": "נגן",
+  "player.now_playing": "מתנגן כעת",
+  "player.play": "נגן",
+  "player.pause": "השהה",
+  "player.stop": "עצור",
+  "player.next": "הבא",
+  "player.previous": "הקודם",
+  "player.shuffle": "ערבוב",
+  "player.repeat": "חזרה",
+  "player.no_media": "אין נגן פעיל",
+  "player.visualizer": "תצוגה חזותית של שמע",
+  "player.source": "מקור מדיה",
+  "player.volume": "עוצמת קול",
+  "player.mute": "השתקה",
+  "player.live": "שידור חי"
 }
