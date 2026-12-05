@@ -1,0 +1,3 @@
+# Weather v1.1 development draft
+
+Run `python3 plugins/weather/generate-dynamic.py` from the repository root to generate five independent SVG layers and an animated SVG prototype per static scene. Requires Python 3.9+. Static v1.0 assets remain unchanged. Motion is opt-in; native renderer should cache textures, clip to widget bounds, use monotonic time, cap at 30 FPS (15 economy), pause when hidden and use static WebP for reduced motion. SMIL previews are not native integration. Cloud, rain, snow and fog loops require validation. Lightning, wind, star twinkling, animated icons and time transitions remain pending. Generator is not yet tested against all repository scenes.

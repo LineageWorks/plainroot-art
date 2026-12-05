@@ -1,0 +1,16 @@
+{
+  "version": "1.1.0-draft",
+  "animatedPath": "scenes/{device}/{condition}/animated.svg",
+  "staticPath": "scenes/{device}/{condition}/scene.webp",
+  "layerOrder": [
+    "sky",
+    "clouds",
+    "landscape",
+    "foreground",
+    "effects"
+  ],
+  "defaultEnabled": false,
+  "pauseWhenHidden": true,
+  "reducedMotion": "static",
+  "generated": true
+}
