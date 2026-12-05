@@ -21,7 +21,8 @@
     "battery": "battery",
     "keyboard": "keyboard",
     "clock": "date-time",
-    "menu": "default"
+    "menu": "default",
+    "notifications": "notifications"
   },
   "icons": "shell/panel/icons",
   "theme": "native",

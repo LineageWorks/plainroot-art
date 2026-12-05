@@ -10,6 +10,7 @@
   ],
   "end": [
     "tray",
+    "notifications",
     "volume",
     "network",
     "performance-if-battery",
