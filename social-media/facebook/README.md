@@ -2,4 +2,6 @@
 
 Source graphics, reusable templates, and captions for Plainroot Desktop Facebook posts.
 
-English is the source language. Keep Arabic, Hebrew, Russian, and German translations alongside it. Use light diacritics where they help in Arabic and Hebrew post copy, and keep fully marked versions of the same wording for speech models.
+Prepare posts in English. Add translations when they fit the content and audience. For future Arabic and Hebrew translations, use light diacritics where they help in post copy and keep fully marked versions of the same wording for speech models.
+
+Publish posts manually for now.
