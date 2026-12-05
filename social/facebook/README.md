@@ -12,6 +12,6 @@
 | Profile picture | [plainroot-de-facebook-avatar.png](plainroot-de-facebook-avatar.png) | 1024 × 1024 |
 | Cover photo | [plainroot-de-facebook-cover.jpg](plainroot-de-facebook-cover.jpg) | 851 × 315 |
 
-The avatar places the approved DE circuit-root mark on a dark background with room for Facebook’s circular crop. The cover pairs the approved DE mark and wordmark with a custom circuit-trace design. Preview the cover on desktop and mobile before publishing.
+The avatar places the approved DE circuit-root mark on a dark background with room for Facebook’s circular crop. The cover places the approved DE wordmark above the centered Facebook avatar, framed by circuit traces. Preview the cover on desktop and mobile before publishing.
 
 Artwork adapted from the Plainroot DE identity by Lineage Works and Plainroot Art. See the [repository license](../../LICENSE).
