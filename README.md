@@ -31,4 +31,4 @@ The Plainroot OBS streaming collections are in `streaming/obs-studio/`. Enable o
 
 ## Social media
 
-The [Facebook Page kit](social/facebook/) includes the Plainroot OS avatar, cover, and Page copy.
+The [Facebook Page kit](social/facebook/) includes the Plainroot DE avatar, cover, and Page copy.
