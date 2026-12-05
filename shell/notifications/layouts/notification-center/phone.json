@@ -1,0 +1,12 @@
+{
+  "presentation": "sheet",
+  "scroll": "content",
+  "filters": [
+    "all",
+    "system",
+    "apps",
+    "unread"
+  ],
+  "bulkClear": "noncritical",
+  "direction": "logical"
+}

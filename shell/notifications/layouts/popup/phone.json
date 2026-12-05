@@ -1,0 +1,8 @@
+{
+  "presentation": "full-width-banner",
+  "maxVisible": 2,
+  "anchor": "logical-end",
+  "safeArea": true,
+  "overflow": "notification-center",
+  "persistentDanger": true
+}

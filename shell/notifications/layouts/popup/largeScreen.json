@@ -1,0 +1,8 @@
+{
+  "presentation": "panel-end-stack",
+  "maxVisible": 4,
+  "anchor": "logical-end",
+  "safeArea": true,
+  "overflow": "notification-center",
+  "persistentDanger": true
+}

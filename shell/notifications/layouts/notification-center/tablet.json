@@ -1,0 +1,12 @@
+{
+  "presentation": "control-center-section",
+  "scroll": "content",
+  "filters": [
+    "all",
+    "system",
+    "apps",
+    "unread"
+  ],
+  "bulkClear": "noncritical",
+  "direction": "logical"
+}

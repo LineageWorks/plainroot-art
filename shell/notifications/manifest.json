@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "status": "approved-artwork",
+  "styles": [
+    "normal",
+    "info",
+    "danger"
+  ],
+  "sources": [
+    "system",
+    "browser",
+    "rss",
+    "applications"
+  ],
+  "profiles": [
+    "phone",
+    "tablet",
+    "desktop",
+    "largeScreen"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "he",
+    "ru",
+    "de"
+  ],
+  "backend": "existing-freedesktop-service",
+  "route": "notifications"
+}
