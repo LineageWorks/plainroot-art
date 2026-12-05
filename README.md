@@ -28,3 +28,7 @@ Relay v1.0.0 installs with `-Dgames=true`; historical starter artwork and guides
 ## OBS Studio
 
 The Plainroot OBS streaming collections are in `streaming/obs-studio/`. Enable optional installation with `-Dstreaming=true`. Copy the installed collection from `share/plainroot-art/streaming/obs-studio/` to a permanent writable user directory before running `python3 prepare.py`, then import the generated JSON in OBS. See its README.txt for capture and chat setup.
+
+## Social media
+
+The [Facebook Page kit](social/facebook/) includes the Plainroot OS avatar, cover, and Page copy.
