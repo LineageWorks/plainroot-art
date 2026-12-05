@@ -6,9 +6,9 @@ Lineage Works offers original Plainroot Art material that it has the right to
 license under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 This does not license third-party material or grant trademark rights. Preserve
 asset-specific notices; those notices control when they differ from the
-repository default. The project owner designated the original Plainroot
-artwork for this license. Individual contributors are not named in all of the
-imported collection records.
+repository default. On 2026-12-05, the project owner confirmed that they
+generated the original Plainroot artwork. They designated it for this license
+with attribution to Lineage Works.
 
 Suggested attribution for an unmodified original asset:
 

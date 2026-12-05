@@ -116,6 +116,7 @@
     ]
   },
   "provenance": {
+    "owner_statement": "On 2026-12-05 the project owner confirmed that they generated the original Plainroot artwork. Attribute it to Lineage Works as described in CREDITS.md.",
     "wallpaper_products": {
       "files": "wallpaper-originals/**/*.png",
       "count": 24,
