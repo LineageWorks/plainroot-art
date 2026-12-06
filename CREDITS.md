@@ -19,6 +19,10 @@ asset. Share adapted material under CC BY-SA 4.0 as its terms require.
 
 ## Recorded sources
 
+- Oreo cursor artwork by Alexey Varfolomeev is distributed with its own
+  [GNU GPL version 2 license](cursors/oreo/LICENSE) and [original credits](cursors/oreo/AUTHORS).
+  The import revision and changes are documented with the
+  [cursor source collection](cursors/oreo/README.md).
 - The 24 raster files in `wallpaper-originals/` contain embedded C2PA metadata
   that reports creation and conversion by OpenAI Media Service API using
   ChatGPT `gpt-image` on 2026-11-21. This records the generation tool, not the

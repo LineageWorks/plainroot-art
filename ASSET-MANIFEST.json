@@ -10,6 +10,14 @@
   },
   "imports": [
     {
+      "source": "https://github.com/alexinasra/mydotfiles/tree/469b8c513405eff7abfa7a43d14a2d09a41fe8d9/projects/oreo-cursors",
+      "destination": "cursors/oreo/",
+      "status": "cursor generation artwork",
+      "creator_attribution": "Oreo cursor artwork by Alexey Varfolomeev. See cursors/oreo/AUTHORS for the original credits.",
+      "rights_scope": "Third-party cursor artwork distributed under the included GNU GPL version 2 license.",
+      "source_record": "The referenced SVG templates and license were copied verbatim, with the original credits preserved. The cursor manifest converts the original xcursorgen configurations and cursorList and adds current Wayland aliases."
+    },
+    {
       "archive": "plainroot-art-v3.zip",
       "destination": "",
       "status": "desktop baseline",

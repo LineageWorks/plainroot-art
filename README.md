@@ -13,7 +13,12 @@ meson setup build --prefix=/usr/local
 meson install -C build
 ```
 
-For a staged package: `DESTDIR="$PWD/stage" meson install -C build`. Enable optional collections with `-Dgames=true`, `-Ddevelopment_assets=true`, or `-Dsource_artwork=true` at setup. Default installs themes, raster wallpapers, branding and metadata. The license installs under `share/licenses/plainroot-art/`. Refresh icon caches after installation if required by the desktop. Game paths are proposed and not yet integrated with game executables. Meson setup and the install plan were verified with Meson 1.9.1.
+For a staged package: `DESTDIR="$PWD/stage" meson install -C build`. Enable optional collections with `-Dgames=true`, `-Ddevelopment_assets=true`, or `-Dsource_artwork=true` at setup. Default installs themes, raster wallpapers, branding, Oreo cursor sources, and metadata. The license installs under `share/licenses/plainroot-art/`. Refresh icon caches after installation if required by the desktop. Game paths are proposed and not yet integrated with game executables. Meson setup and the install plan were verified with Meson 1.9.1.
+
+Appearance uses the SVG templates and hotspot manifest installed under
+`share/plainroot-art/cursors/oreo/`. That collection includes its own
+[license and source information](cursors/oreo/README.md). Use
+`-Dcursor_sources=false` to omit the collection from the install.
 
 Unless an asset has a separate notice, original artwork and other copyrightable material in this repository that Lineage Works has the rights to license are offered under CC BY-SA 4.0. Attribute it to Lineage Works and Plainroot Art, link to the license, and identify modifications when redistributing it. Share adapted material under CC BY-SA 4.0. The license does not grant third-party rights or trademark rights; preserve any asset-specific notices. Source records and their limits are listed in `CREDITS.md` and `ASSET-MANIFEST.json`.
 

@@ -11,6 +11,9 @@ if get_option('icon_themes')
     install_subdir('icons/' + theme, install_dir: data / 'icons')
   endforeach
 endif
+if get_option('cursor_sources')
+  install_subdir('cursors/oreo', install_dir: data / 'plainroot-art' / 'cursors')
+endif
 if get_option('wallpapers')
   install_subdir('wallpaper-originals/os', install_dir: data / 'backgrounds' / 'plainroot')
   install_subdir('wallpaper-originals/de', install_dir: data / 'backgrounds' / 'plainroot')
