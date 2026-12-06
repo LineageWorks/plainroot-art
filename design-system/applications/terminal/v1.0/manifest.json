@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "slogan": "Beyond the command line.",
   "assets": [
     "application/standard-light.svg",
@@ -19,5 +19,6 @@
     "application/compact-portrait-dark.svg",
     "application/compact-landscape-dark.svg",
     "branding-dark.svg"
-  ]
+  ],
+  "approval_date": "2026-12-06"
 }
