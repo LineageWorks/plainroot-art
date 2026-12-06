@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "status": "visual-review-candidate",
+  "source": "LineageWorks/plainroot-rss",
+  "palette": "illustrative",
+  "widget_distribution": "bundled-with-rss",
+  "widget_styles": [
+    "headlines",
+    "featured",
+    "overview",
+    "digest"
+  ],
+  "components": [
+    "PR-NAV-003",
+    "PR-NAV-004",
+    "PR-DAT-004",
+    "PR-DAT-005",
+    "PR-CNT-006",
+    "PR-CNT-007",
+    "PR-CNT-008",
+    "PR-LAY-004",
+    "PR-LAY-005",
+    "PR-FBK-005",
+    "PR-SHL-004"
+  ],
+  "assets": [
+    "application/entries-light.svg",
+    "application/feeds-light.svg",
+    "application/expanded-light.svg",
+    "application/compact-light.svg",
+    "widget/headlines-light.svg",
+    "widget/featured-light.svg",
+    "widget/overview-light.svg",
+    "widget/digest-light.svg",
+    "tray/menu-light.svg",
+    "notifications/new-entries-light.svg",
+    "application/entries-dark.svg",
+    "application/feeds-dark.svg",
+    "application/expanded-dark.svg",
+    "application/compact-dark.svg",
+    "widget/headlines-dark.svg",
+    "widget/featured-dark.svg",
+    "widget/overview-dark.svg",
+    "widget/digest-dark.svg",
+    "tray/menu-dark.svg",
+    "notifications/new-entries-dark.svg"
+  ]
+}
