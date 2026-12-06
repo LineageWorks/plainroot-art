@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "assets": [
     "manager/grid-light.svg",
     "manager/list-light.svg",
@@ -57,5 +57,6 @@
     "components/selection-dark.svg",
     "components/preview-dark.svg"
   ],
-  "icon_status": "approved Option A; original Digital Leaf folder icon"
+  "icon_status": "approved Option A; original Digital Leaf folder icon",
+  "approval_date": "2026-12-06"
 }
