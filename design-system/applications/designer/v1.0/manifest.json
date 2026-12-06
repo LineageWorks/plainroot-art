@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "slogan": "From concept to reality.",
   "assets": [
     "workspace/welcome-light.svg",
@@ -65,5 +65,6 @@
     "review/theme-dark.svg",
     "review/recovery-dark.svg",
     "branding-dark.svg"
-  ]
+  ],
+  "approval_date": "2026-12-06"
 }
