@@ -1,5 +1,12 @@
 # File Manager & File Chooser v1.0
 
-Visually approved 2026-12-06. 54 paired editable SVG studies generated from common layout helpers. Fictional files, illustrative semantic palettes and generic folder/file content glyphs; approved Option A application icon embedded in all 30 manager/chooser window references. Existing icons untouched. Portal backend ownership unresolved. Chooser actions are restricted to selection/save; manager operations are proposals where not currently supported. Render, RTL, accessibility and native integration testing pending.
+Visually approved 2026-12-06. The 54 editable SVG studies use fictional files,
+illustrative palettes, and the approved Digital Leaf folder icon. The chooser
+references cover selection and save workflows for the `plainroot-filechooser`
+portal backend. Native acceptance is tracked by the owning applications.
 
-Approved artwork: plainroot-art 1472cae, icon family cfeafc2, integration completed 9db8a27. Nine SVG masters and symbolic exports committed. PNG exports pending execution of `sh applications/export-filemanager.sh`; render and small-size validation pending. Portal backend ownership remains unresolved.
+The original, compact and micro SVG masters are in `applications/svg/`.
+`sh applications/export-filemanager.sh` renders 16, 24, 32, 48, 64, 96, 128
+and 256 pixel PNGs for both themes. The exports are included in the
+`Plainroot-Light` and `Plainroot-Dark` icon themes. Artwork by Lineage Works
+and Plainroot Art under CC BY-SA 4.0.

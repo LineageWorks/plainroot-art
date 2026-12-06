@@ -125,6 +125,14 @@
   },
   "provenance": {
     "owner_statement": "On 2026-12-05 the project owner confirmed that they generated the original Plainroot artwork. Attribute it to Lineage Works as described in CREDITS.md.",
+    "filemanager_icon": {
+      "source_files": "applications/svg/{original,compact,micro}/{light,dark}/plainroot-filemanager.svg",
+      "source_revision": "cfeafc2",
+      "destination": "icons/Plainroot-{Light,Dark}/*x*/apps/plainroot-filemanager.png",
+      "attribution": "Lineage Works, Plainroot Art",
+      "status": "Approved Digital Leaf artwork, exported without changes to the SVG masters.",
+      "verification": "Each of the 16 RGBA exports has the requested dimensions and matches its installed icon-theme copy byte for byte."
+    },
     "wallpaper_products": {
       "files": "wallpaper-originals/**/*.png",
       "count": 24,
