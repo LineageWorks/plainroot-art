@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "status": "visually-approved-reference",
+  "source": "plainroot-toolkit/examples/lua_todos",
+  "palette_status": "illustrative, not generator output",
+  "roles": {
+    "light": {
+      "surface": "#F7FAF4",
+      "on_surface": "#202920",
+      "surface_container": "#EDF2E9",
+      "on_surface_variant": "#566457",
+      "primary": "#42694A",
+      "on_primary": "#FFFFFF",
+      "outline_variant": "#CCD7CA",
+      "secondary_container": "#D6E9D3",
+      "on_secondary_container": "#243C27",
+      "tertiary_container": "#E5D8F0",
+      "on_tertiary_container": "#3D294D"
+    },
+    "dark": {
+      "surface": "#171D19",
+      "on_surface": "#DDE5DA",
+      "surface_container": "#222A24",
+      "on_surface_variant": "#B5C2B4",
+      "primary": "#A8CBA9",
+      "on_primary": "#19351F",
+      "outline_variant": "#49564B",
+      "secondary_container": "#354C39",
+      "on_secondary_container": "#D6E9D3",
+      "tertiary_container": "#51415F",
+      "on_tertiary_container": "#E5D8F0"
+    }
+  },
+  "metrics": {
+    "window": [
+      1024,
+      720
+    ],
+    "minimum": [
+      320,
+      320
+    ],
+    "content_max_width": 960,
+    "dialog_width": 560,
+    "dialog_padding": 24,
+    "field_spacing": 20,
+    "field_height": 56,
+    "button_height": 40
+  },
+  "components": [
+    "PR-ACT-001",
+    "PR-ACT-002",
+    "PR-ACT-003",
+    "PR-INP-001",
+    "PR-INP-002",
+    "PR-INP-003",
+    "PR-INP-004",
+    "PR-INP-005",
+    "PR-INP-006",
+    "PR-DAT-001",
+    "PR-CNT-001",
+    "PR-FBK-001",
+    "PR-FBK-002",
+    "PR-OVL-001",
+    "PR-LAY-001"
+  ]
+}
