@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "slogan": "From arithmetic to astronomy.",
   "source": "LineageWorks/plainroot-calculator",
   "icon_source": "applications/svg/original/{light,dark}/plainroot-calculator.svg",
@@ -29,5 +29,6 @@
     "function-browser-dark.svg",
     "history-dark.svg",
     "branding-dark.svg"
-  ]
+  ],
+  "approval_date": "2026-12-06"
 }
