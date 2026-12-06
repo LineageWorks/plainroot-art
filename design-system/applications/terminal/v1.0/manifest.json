@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "status": "visual-review-candidate",
+  "slogan": "Beyond the command line.",
+  "assets": [
+    "application/standard-light.svg",
+    "application/unicode-light.svg",
+    "application/ansi-light.svg",
+    "application/image-light.svg",
+    "application/3d-module-light.svg",
+    "application/compact-portrait-light.svg",
+    "application/compact-landscape-light.svg",
+    "branding-light.svg",
+    "application/standard-dark.svg",
+    "application/unicode-dark.svg",
+    "application/ansi-dark.svg",
+    "application/image-dark.svg",
+    "application/3d-module-dark.svg",
+    "application/compact-portrait-dark.svg",
+    "application/compact-landscape-dark.svg",
+    "branding-dark.svg"
+  ]
+}
