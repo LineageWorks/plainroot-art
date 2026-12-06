@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "source": "LineageWorks/plainroot-rss",
   "palette": "illustrative",
   "widget_distribution": "bundled-with-rss",
@@ -44,5 +44,6 @@
     "widget/digest-dark.svg",
     "tray/menu-dark.svg",
     "notifications/new-entries-dark.svg"
-  ]
+  ],
+  "approval_date": "2026-12-06"
 }
