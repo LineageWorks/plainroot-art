@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "visual-review-candidate",
+  "status": "visually-approved",
   "slogan": "Every character matters.",
   "assets": [
     "application/welcome-light.svg",
@@ -47,5 +47,6 @@
     "dialogs/go-to-line-dark.svg",
     "dialogs/wrap-column-dark.svg",
     "branding-dark.svg"
-  ]
+  ],
+  "approval_date": "2026-12-06"
 }
