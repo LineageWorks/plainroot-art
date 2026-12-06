@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "status": "visual-review-candidate",
+  "slogan": "From arithmetic to astronomy.",
+  "source": "LineageWorks/plainroot-calculator",
+  "icon_source": "applications/svg/original/{light,dark}/plainroot-calculator.svg",
+  "assets": [
+    "standard-light.svg",
+    "compact-light.svg",
+    "scientific-light.svg",
+    "programmer-light.svg",
+    "graphing-light.svg",
+    "engineering-light.svg",
+    "astronomy-light.svg",
+    "worksheet-light.svg",
+    "precision-light.svg",
+    "function-browser-light.svg",
+    "history-light.svg",
+    "branding-light.svg",
+    "standard-dark.svg",
+    "compact-dark.svg",
+    "scientific-dark.svg",
+    "programmer-dark.svg",
+    "graphing-dark.svg",
+    "engineering-dark.svg",
+    "astronomy-dark.svg",
+    "worksheet-dark.svg",
+    "precision-dark.svg",
+    "function-browser-dark.svg",
+    "history-dark.svg",
+    "branding-dark.svg"
+  ]
+}
