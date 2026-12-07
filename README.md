@@ -30,6 +30,11 @@ DasCapital identity candidate installs with `-Ddevelopment_assets=true` under `s
 
 Relay v1.0.0 installs with `-Dgames=true`; historical starter artwork and guides install only with `-Ddevelopment_assets=true`.
 
+The [Modeler Visual Profile 10](design-system/applications/modeler/v1.0/README.md)
+SVGs are a static review candidate kept in the source tree. See the
+[handoff](design-system/applications/modeler/v1.0/HANDOFF.md) for verification
+and outstanding review gates.
+
 ## OBS Studio
 
 The Plainroot OBS streaming collections are in `streaming/obs-studio/`. Enable optional installation with `-Dstreaming=true`. Copy the installed collection from `share/plainroot-art/streaming/obs-studio/` to a permanent writable user directory before running `python3 prepare.py`, then import the generated JSON in OBS. See its README.txt for capture and chat setup.

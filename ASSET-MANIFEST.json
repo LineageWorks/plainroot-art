@@ -133,6 +133,14 @@
       "status": "Approved Digital Leaf artwork, exported without changes to the SVG masters.",
       "verification": "Each of the 16 RGBA exports has the requested dimensions and matches its installed icon-theme copy byte for byte."
     },
+    "modeler_profile_10": {
+      "source_revision": "c2f9dc6",
+      "destination": "design-system/applications/modeler/v1.0/",
+      "status": "Static review candidate outside the runtime package.",
+      "manifest": "design-system/applications/modeler/v1.0/manifest.json",
+      "manifest_sha256": "de586db6c673f402df206c720c78a9e0169dd965d8605b3d7c054d432b37f2cb",
+      "verification": "The 150 SVGs match the collection manifest and produced identical PNG hashes across two Inkscape 1.4.4 renders. Visual acceptance remains pending."
+    },
     "wallpaper_products": {
       "files": "wallpaper-originals/**/*.png",
       "count": 24,
