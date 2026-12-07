@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "adaptive-integration-review-candidate",
+  "status": "packaged-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -150,6 +150,15 @@
     "integration/missing-reference-light.svg",
     "integration/missing-reference-dark.svg",
     "integration/owner-unavailable-light.svg",
-    "integration/owner-unavailable-dark.svg"
-  ]
+    "integration/owner-unavailable-dark.svg",
+    "identity/branding-light.svg",
+    "identity/branding-dark.svg"
+  ],
+  "design_bible_status": "approved",
+  "verification": {
+    "inventory": "passed at source revision eee58a8cab052b22590a8ca24107c317a93ca4a1",
+    "xml_render": "pending execution of included verifier",
+    "native": "pending",
+    "notation_conformance": "pending"
+  }
 }
