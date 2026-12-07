@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "workspace-review-candidate",
+  "status": "authoring-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -68,6 +68,28 @@
     "workspaces/adaptive/medium-light.svg",
     "workspaces/adaptive/medium-dark.svg",
     "workspaces/adaptive/wide-light.svg",
-    "workspaces/adaptive/wide-dark.svg"
+    "workspaces/adaptive/wide-dark.svg",
+    "interactions/inspector/semantic-properties-light.svg",
+    "interactions/inspector/semantic-properties-dark.svg",
+    "interactions/inspector/view-properties-light.svg",
+    "interactions/inspector/view-properties-dark.svg",
+    "interactions/inspector/structured-members-light.svg",
+    "interactions/inspector/structured-members-dark.svg",
+    "interactions/inspector/mixed-selection-light.svg",
+    "interactions/inspector/mixed-selection-dark.svg",
+    "interactions/selection/rectangle-light.svg",
+    "interactions/selection/rectangle-dark.svg",
+    "interactions/selection/group-move-light.svg",
+    "interactions/selection/group-move-dark.svg",
+    "interactions/selection/alignment-light.svg",
+    "interactions/selection/alignment-dark.svg",
+    "interactions/relationships/create-light.svg",
+    "interactions/relationships/create-dark.svg",
+    "interactions/relationships/adjacency-light.svg",
+    "interactions/relationships/adjacency-dark.svg",
+    "interactions/relationships/route-light.svg",
+    "interactions/relationships/route-dark.svg",
+    "interactions/inspector/delete-impact-light.svg",
+    "interactions/inspector/delete-impact-dark.svg"
   ]
 }
