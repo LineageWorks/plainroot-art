@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "symbol-and-marker-review-candidate",
+  "status": "workspace-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -50,6 +50,24 @@
     "relationships/erd/one-or-many.svg",
     "relationships/erd/zero-or-many.svg",
     "relationships/markers-light.svg",
-    "relationships/markers-dark.svg"
+    "relationships/markers-dark.svg",
+    "workspaces/workbench/compact-light.svg",
+    "workspaces/workbench/compact-dark.svg",
+    "workspaces/workbench/medium-light.svg",
+    "workspaces/workbench/medium-dark.svg",
+    "workspaces/workbench/wide-light.svg",
+    "workspaces/workbench/wide-dark.svg",
+    "workspaces/focus/compact-light.svg",
+    "workspaces/focus/compact-dark.svg",
+    "workspaces/focus/medium-light.svg",
+    "workspaces/focus/medium-dark.svg",
+    "workspaces/focus/wide-light.svg",
+    "workspaces/focus/wide-dark.svg",
+    "workspaces/adaptive/compact-light.svg",
+    "workspaces/adaptive/compact-dark.svg",
+    "workspaces/adaptive/medium-light.svg",
+    "workspaces/adaptive/medium-dark.svg",
+    "workspaces/adaptive/wide-light.svg",
+    "workspaces/adaptive/wide-dark.svg"
   ]
 }
