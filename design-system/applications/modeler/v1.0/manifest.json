@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "symbol-review-candidate",
+  "status": "symbol-and-marker-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -35,6 +35,21 @@
     "notation/sysml/part.svg",
     "notation/sysml/requirement.svg",
     "notation/sysml/symbols-light.svg",
-    "notation/sysml/symbols-dark.svg"
+    "notation/sysml/symbols-dark.svg",
+    "relationships/c4/directed-link.svg",
+    "relationships/flowchart/transition.svg",
+    "relationships/uml-class/association.svg",
+    "relationships/uml-class/aggregation.svg",
+    "relationships/uml-class/composition.svg",
+    "relationships/uml-class/generalization.svg",
+    "relationships/bpmn/sequence-flow.svg",
+    "relationships/bpmn/default-sequence-flow.svg",
+    "relationships/sysml/satisfy.svg",
+    "relationships/erd/exactly-one.svg",
+    "relationships/erd/zero-or-one.svg",
+    "relationships/erd/one-or-many.svg",
+    "relationships/erd/zero-or-many.svg",
+    "relationships/markers-light.svg",
+    "relationships/markers-dark.svg"
   ]
 }
