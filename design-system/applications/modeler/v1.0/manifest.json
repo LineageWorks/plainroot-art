@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "diagnostics-agent-review-candidate",
+  "status": "adaptive-integration-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -128,6 +128,28 @@
     "agent-review/permissions-light.svg",
     "agent-review/permissions-dark.svg",
     "agent-review/denied-light.svg",
-    "agent-review/denied-dark.svg"
+    "agent-review/denied-dark.svg",
+    "adaptive/phone-navigator-light.svg",
+    "adaptive/phone-navigator-dark.svg",
+    "adaptive/phone-inspector-light.svg",
+    "adaptive/phone-inspector-dark.svg",
+    "adaptive/phone-review-light.svg",
+    "adaptive/phone-review-dark.svg",
+    "adaptive/landscape-light.svg",
+    "adaptive/landscape-dark.svg",
+    "adaptive/tablet-rtl-light.svg",
+    "adaptive/tablet-rtl-dark.svg",
+    "adaptive/desktop-rtl-light.svg",
+    "adaptive/desktop-rtl-dark.svg",
+    "adaptive/accessible-tree-light.svg",
+    "adaptive/accessible-tree-dark.svg",
+    "integration/references-light.svg",
+    "integration/references-dark.svg",
+    "integration/handoff-light.svg",
+    "integration/handoff-dark.svg",
+    "integration/missing-reference-light.svg",
+    "integration/missing-reference-dark.svg",
+    "integration/owner-unavailable-light.svg",
+    "integration/owner-unavailable-dark.svg"
   ]
 }
