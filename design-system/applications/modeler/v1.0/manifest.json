@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "composition-template-review-candidate",
+  "status": "diagnostics-agent-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -108,6 +108,26 @@
     "templates/preview-light.svg",
     "templates/preview-dark.svg",
     "templates/dependencies-light.svg",
-    "templates/dependencies-dark.svg"
+    "templates/dependencies-dark.svg",
+    "diagnostics/problems-light.svg",
+    "diagnostics/problems-dark.svg",
+    "diagnostics/rejected-edit-light.svg",
+    "diagnostics/rejected-edit-dark.svg",
+    "diagnostics/correction-light.svg",
+    "diagnostics/correction-dark.svg",
+    "agent-review/queue-light.svg",
+    "agent-review/queue-dark.svg",
+    "agent-review/comparison-light.svg",
+    "agent-review/comparison-dark.svg",
+    "agent-review/move-preview-light.svg",
+    "agent-review/move-preview-dark.svg",
+    "agent-review/stale-light.svg",
+    "agent-review/stale-dark.svg",
+    "agent-review/destructive-impact-light.svg",
+    "agent-review/destructive-impact-dark.svg",
+    "agent-review/permissions-light.svg",
+    "agent-review/permissions-dark.svg",
+    "agent-review/denied-light.svg",
+    "agent-review/denied-dark.svg"
   ]
 }
