@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "authoring-review-candidate",
+  "status": "composition-template-review-candidate",
   "slogan": "Make complexity visible.",
   "assets": [
     "notation/c4/person.svg",
@@ -90,6 +90,24 @@
     "interactions/relationships/route-light.svg",
     "interactions/relationships/route-dark.svg",
     "interactions/inspector/delete-impact-light.svg",
-    "interactions/inspector/delete-impact-dark.svg"
+    "interactions/inspector/delete-impact-dark.svg",
+    "composition/overview-light.svg",
+    "composition/overview-dark.svg",
+    "composition/expanded-light.svg",
+    "composition/expanded-dark.svg",
+    "composition/source-view-light.svg",
+    "composition/source-view-dark.svg",
+    "composition/conflict-light.svg",
+    "composition/conflict-dark.svg",
+    "templates/extract-light.svg",
+    "templates/extract-dark.svg",
+    "templates/library-light.svg",
+    "templates/library-dark.svg",
+    "templates/bind-light.svg",
+    "templates/bind-dark.svg",
+    "templates/preview-light.svg",
+    "templates/preview-dark.svg",
+    "templates/dependencies-light.svg",
+    "templates/dependencies-dark.svg"
   ]
 }
