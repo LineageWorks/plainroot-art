@@ -15,6 +15,10 @@ meson install -C build
 
 For a staged package: `DESTDIR="$PWD/stage" meson install -C build`. Enable optional collections with `-Dgames=true`, `-Ddevelopment_assets=true`, or `-Dsource_artwork=true` at setup. Default installs themes, raster wallpapers, branding, Oreo cursor sources, and metadata. The license installs under `share/licenses/plainroot-art/`. Refresh icon caches after installation if required by the desktop. Game paths are proposed and not yet integrated with game executables. Meson setup and the install plan were verified with Meson 1.9.1.
 
+With `-Dicon_themes=true`, Calculator, Editor, File Manager, RSS, and Terminal
+also install their launch icons in the freedesktop `hicolor` fallback theme.
+Plainroot Light and Plainroot Dark still take precedence when selected.
+
 Appearance uses the SVG templates and hotspot manifest installed under
 `share/plainroot-art/cursors/oreo/`. That collection includes its own
 [license and source information](cursors/oreo/README.md). Use

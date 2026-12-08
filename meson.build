@@ -10,6 +10,25 @@ if get_option('icon_themes')
   foreach theme : ['Plainroot-Light', 'Plainroot-Dark']
     install_subdir('icons/' + theme, install_dir: data / 'icons')
   endforeach
+
+  # Keep the icon names used by the Consumer desktop entries available in other themes.
+  consumer_icons = [
+    'plainroot-calculator',
+    'plainroot-editor',
+    'plainroot-filemanager',
+    'plainroot-rss',
+    'plainroot-terminal',
+  ]
+  foreach icon : consumer_icons
+    install_data(
+      'icons/Plainroot-Light/48x48/apps' / (icon + '.png'),
+      install_dir: data / 'icons/hicolor/48x48/apps',
+    )
+    install_data(
+      'icons/Plainroot-Light/scalable/apps' / (icon + '.svg'),
+      install_dir: data / 'icons/hicolor/scalable/apps',
+    )
+  endforeach
 endif
 if get_option('cursor_sources')
   install_subdir('cursors/oreo', install_dir: data / 'plainroot-art' / 'cursors')
